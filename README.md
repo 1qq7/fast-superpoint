@@ -94,7 +94,7 @@ torch.onnx.export(
 
 ```python
 extractor = SuperPointExtractor(
-    weights_path='superpoint.pth',
+    weights_path='superpoint_v1.pth',
     max_keypoints=1000,        # 最大关键点数量
     score_threshold=0.05,      # 置信度阈值
     target_size=320,           # 图像缩放尺寸
@@ -150,9 +150,10 @@ extractor = SuperPointExtractor(
 ```
 fast-superpoint/
 ├── fast_superpoint.py    # 核心实现
-├── superpoint.onnx        # 导出的 ONNX 模型
-└── README.md              # 本文档
+├── superpoint_v1.pth     # pytorch 预训练模型
+└── README.md             # 本文档
 ```
+预训练模型来源：[SuperPointPretrainedNetwork](https://github.com/magicleap/SuperPointPretrainedNetwork)
 
 ## 引用
 
